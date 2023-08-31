@@ -1,0 +1,4 @@
+- [Home](https://github.com/MadLadSquad/UntitledI18N/wiki/Home)
+- Installation and Configuration
+- The translation format
+- Using the translation API

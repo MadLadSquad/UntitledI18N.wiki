@@ -22,7 +22,7 @@ translations:
     text: "This uses a variable. Text: {var1}"
   - id: dynamic-interpolation-with-conditional
     text: "This uses a variable. Text: {var2}"
-    var-switch:
+    switch:
       - var: var2
         default: "{var2} targets"
         cases:
@@ -65,7 +65,7 @@ When doing dynamic interpolation, you can also do conditional statements with th
 ```yaml
 - id: dynamic-interpolation-with-conditional
   text: "This uses a variable. Text: {var2}"
-  var-switch:
+  switch:
     - var: var2
       default: "{var2} targets"
       cases:

@@ -1,4 +1,4 @@
 - [Home](https://github.com/MadLadSquad/UntitledI18N/wiki/Home)
 - [Installation and Configuration](https://github.com/MadLadSquad/UntitledI18N/wiki/Installation-and-configuration)
 - [The translation format](https://github.com/MadLadSquad/UntitledI18N/wiki/The-translation-format)
-- Using the translation API
+- [Using the translation API](https://github.com/MadLadSquad/UntitledI18N/wiki/Using-the-translation-API)

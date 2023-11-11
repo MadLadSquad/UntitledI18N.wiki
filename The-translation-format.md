@@ -1,5 +1,6 @@
 ## The `ui18n-config.yaml` file
-The `ui18n-config.yaml` file is placed in the same directory as all other translations and contains metadata and settings for the library. It looks like this:
+The `ui18n-config.yaml` file is placed in the same directory as all other translations and contains metadata and 
+settings for the library. It looks like this:
 ```yaml
 terms:
   - v1: 1
@@ -39,7 +40,8 @@ Normal strings look like this:
 ```
 As you can see, no special syntax is applied
 
-Sometimes you might want to add interpolation to the string, to do this, use `{}` to mark the position that should be replaced by the interpolated value. Example:
+Sometimes you might want to add interpolation to the string, to do this, use `{}` to mark the position that should be 
+replaced by the interpolated value. Example:
 ```yaml
 - id: interpolated-string
   text: "This is an interpolated string. Values: {}, {}, {}"
@@ -51,7 +53,8 @@ Strings can also use static variable interpolation by interpolating `terms`. Exa
 - id: static-interpolation
   text: "This is an interpolated string. Values: {term1}"
 ```
-When the library is initialised, `term1` will be substituted with its value and interpolation into this string will no longer be possible
+When the library is initialised, `term1` will be substituted with its value and interpolation into this string will no
+longer be possible
 
 ## Dynamically interpolated strings
 You can also use dynamic interpolation using libraries pushed to the translation engine. Example:
@@ -61,7 +64,9 @@ You can also use dynamic interpolation using libraries pushed to the translation
 ```
 
 ## Dynamically interpolated strings with conditions
-When doing dynamic interpolation, you can also do conditional statements with the variable's value so that you can provide better support for cases, pluralisation and other grammatical features that require modification of parts of phrases. Example:
+When doing dynamic interpolation, you can also do conditional statements with the variable's value so that you can 
+provide better support for cases, pluralisation and other grammatical features that require modification of parts of 
+phrases. Example:
 ```yaml
 - id: dynamic-interpolation-with-conditional
   text: "This uses a variable. Text: {var2}"

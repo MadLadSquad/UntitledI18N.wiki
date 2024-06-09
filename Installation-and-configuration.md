@@ -21,7 +21,7 @@ variable to `ON` and set the `YAML_CPP_INCLUDE_DIRS_T` variable to be equal to t
 bundled version.
 
 > [!NOTE]
-> Note: Windows will always be in "vendored" mode.
+> Windows will always be in "vendored" mode.
 
 ### Enabling installation of files
 If you're using CMake, set `UIMGUI_INSTALL` to `ON` to install the headers and library.

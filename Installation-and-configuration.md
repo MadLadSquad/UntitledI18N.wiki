@@ -20,7 +20,8 @@ You might also "vendor" `yaml-cpp` for your own project. In this case, you can s
 variable to `ON` and set the `YAML_CPP_INCLUDE_DIRS_T` variable to be equal to the include directories of your own 
 bundled version.
 
-Note: Windows will always be in "vendored" mode.
+> [!NOTE]
+> Note: Windows will always be in "vendored" mode.
 
 ### Enabling installation of files
 If you're using CMake, set `UIMGUI_INSTALL` to `ON` to install the headers and library.

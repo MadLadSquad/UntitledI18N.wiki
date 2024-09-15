@@ -7,10 +7,10 @@ The library also depends on the `yaml-cpp` library, which is added as a submodul
 
 ## Configuration
 ### Exporting symbols out of the library
-To export symbols out of the library, define the `UVK_LOG_EXPORT_FROM_LIBRARY` macro. When compiling the library, also 
-make sure to define the `UVK_LIB_COMPILE` macro, otherwise the linker will try to import the symbols, not export them.
+If you want to export the symbols of the library out of a DLL, simply define the `MLS_EXPORT_LIBRARY` macro. 
+Then when building the library, make sure the macro `MLS_LIB_COMPILE` is enabled.
 
-This is enabled and handled by default for CMake users.
+Users of CMake will have that enabled by default.
 
 ### Configuring `yaml-cpp`
 Users of CMake can vendor `yaml-cpp` by setting the `BUILD_VARIANT_VENDOR` CMake variable to `ON`. Otherwise, 

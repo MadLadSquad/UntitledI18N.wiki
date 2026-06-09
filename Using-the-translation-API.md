@@ -10,7 +10,7 @@ The 2 functions take a `LanguageCodes` enum and a C string respectively. The `La
 codes that may be used to develop translations. They are listed in source code [here](https://github.com/MadLadSquad/UntitledI18N/blob/master/Common.h).
 
 ## Translation API
-Translations are managed by the `TranslationEngine` class, part of the `UI18N` namespace. It has 3 member functions:
+Translations are managed by the `TranslationEngine` class, part of the `UI18N` namespace. It has the following member functions:
 1. `init` - Initialises the translation engine and returns a result
 1. `get` - Fetches and computes a translated string
 1. `pushVariable` - Adds a variable to the engine for long-term storage
@@ -36,22 +36,22 @@ You should interpret the fields like this:
 1. `UI18N_INIT_RESULT_INVALID_TRANSLATION` - This is returned as a warning when an invalid translation was found during the static interpolation phase
 
 ### The `pushVariable` function
-Given a string ID and a string value, pushes a variable to the translation engine for long term storage. 
+Given a string ID and a string value, pushes a variable to the translation engine for long-term storage.
 This is not translated.
 
 ### The `get` function
-Returns a string, given a string ID. 
+Returns a string, given a string ID.
 
-Additionally, you can override the 1st default argument and provide an array of type `std::vector<ui18nstring>` 
-for positional arguments. 
+Additionally, you can override the 1st default argument and provide an array of type `std::vector<ui18nstring>`
+for positional arguments.
 
-You can also override the second default argument and provide a map of type `ui18nmap<ui18nstring, ui18nstring>`, 
-for temporary sort-lived variables.
+You can also override the second default argument and provide a map of type `ui18nmap<ui18nstring, ui18nstring>`
+for temporary short-lived variables.
 
 An empty string may be returned if a string is crafted to be empty or no translation is found.
 
 ### The `setCurrentLocale` function
-Given an argument, representing a new locale, changes the current locale to the new one.
+Given an argument representing a new locale, changes the current locale to the new one.
 
 ### The `getExistingLocales` function
 Returns a list of locales that have at least 1 translation present.

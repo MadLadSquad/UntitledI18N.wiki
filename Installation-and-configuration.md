@@ -3,7 +3,7 @@ To install the library, simply compile all the source files statically into your
 can use the provided `CMakeLists.txt` file as a submodule. Finally, you may use `pkgconfig` to find the library if
 installed using a system package.
 
-The library also depends on the `yaml-cpp` library, which is added as a submodule for convenience.
+The library also depends on the `rapidyaml` library, which is added as a submodule for convenience.
 
 ## Configuration
 ### Exporting symbols out of the library
@@ -12,13 +12,8 @@ Then, when building the library, make sure the macro `MLS_LIB_COMPILE` is enable
 
 Users of CMake will have that enabled by default.
 
-### Configuring `yaml-cpp`
-Users of CMake can vendor `yaml-cpp` by setting the `BUILD_VARIANT_VENDOR` CMake variable to `ON`. Otherwise,
-CMake will try to use pkgconfig to find it.
-
-You might also "vendor" `yaml-cpp` for your own project. In this case, you can set the `USE_PRECONFIGURED_YAML`
-variable to `ON` and set the `YAML_CPP_INCLUDE_DIRS_T` variable to be equal to the include directories of your own
-bundled version.
+### Configuring `rapidyaml`
+By default, the library compiles the bundled `rapidyaml` submodule. If you want to use your own preconfigured version of `rapidyaml`, set the `USE_PRECONFIGURED_YAML` CMake variable to `ON` and set the `RYML_INCLUDE_DIRS_T` variable to be equal to the include directories of your own version.
 
 > [!NOTE]
 > Windows will always be in "vendored" mode.

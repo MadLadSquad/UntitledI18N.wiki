@@ -23,12 +23,12 @@ language code is set as a default argument, which is equal to `en_US`.
 
 The function returns an `InitialisationResult` enum. It looks like this:
 ```cpp
-enum UI18N_InitialisationResult
+enum InitialisationResult
 {
     UI18N_INIT_RESULT_SUCCESS,
     UI18N_INIT_RESULT_INVALID_CONFIG,
     UI18N_INIT_RESULT_INVALID_TRANSLATION,
-}
+};
 ```
 You should interpret the fields like this:
 1. `UI18N_INIT_RESULT_SUCCESS` - Success, no issues found
